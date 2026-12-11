@@ -1,4 +1,4 @@
-# FiltraCV
+# Smart CV Filter
 
 Web local e intuitiva para filtrar y priorizar CVs en PDF por vacante.
 
@@ -22,14 +22,3 @@ Web local e intuitiva para filtrar y priorizar CVs en PDF por vacante.
 
 ## Privacidad
 Diseñado para ejecutarse **100% local**. Los CVs no se envían a servicios externos por defecto.
-
-# Estructura inicial 
-filtra-cv/
-├── backend/
-│   └── .gitkeep
-├── frontend/
-│   └── .gitkeep
-├── docs/
-│   └── spec.md          # la especificación que definimos
-├── .gitignore
-└── README.md
